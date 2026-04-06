@@ -1,0 +1,56 @@
+# Allowlist policy: only content under DCG/ and DMVG/ is publishable.
+
+# Ignore everything by default.
+*
+
+# Keep this file tracked.
+!.gitignore
+!.gitattributes
+
+# Allow DCG tree.
+!DCG/
+!DCG/**
+
+# Ignore common generated files even inside allowed trees.
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+*.md
+*.yaml
+*.yml
+
+**/checkpoints/
+**/logs/
+**/results/
+**/cache/
+**/output/
+**/predictions/
+**/visualizations/
+**/figures/
+**/models/
+**/saved/
+**/pretrained/
+**/experiments/
+**/runs/
